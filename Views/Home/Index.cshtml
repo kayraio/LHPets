@@ -1,0 +1,162 @@
+@model dynamic
+
+@{
+    ViewData["Title"] = "LH-Pets - Sistema de Gestão";
+}
+
+<div class="container-fluid">
+    <div class="row">
+        <div class="col-12">
+            <h1 class="display-4 text-center mb-5">LH-Pets - Sistema de Gestão</h1>
+        </div>
+    </div>
+
+    <!-- Seção de Clientes -->
+    <div class="row mb-5">
+        <div class="col-12">
+            <h2 class="text-primary mb-4">
+                <i class="fas fa-users"></i> Clientes Cadastrados
+            </h2>
+            <div class="table-responsive">
+                <table class="table table-striped table-hover">
+                    <thead class="table-dark">
+                        <tr>
+                            <th>ID</th>
+                            <th>Nome</th>
+                            <th>CPF/CNPJ</th>
+                            <th>Email</th>
+                            <th>Telefone</th>
+                            <th>Endereço</th>
+                            <th>Cidade</th>
+                            <th>Estado</th>
+                            <th>CEP</th>
+                            <th>Data Cadastro</th>
+                            <th>Status</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                        @if (Model?.Clientes != null)
+                        {
+                            @foreach (var cliente in Model.Clientes)
+                            {
+                                <tr>
+                                    <td>@cliente.Id</td>
+                                    <td>@cliente.Nome</td>
+                                    <td>@cliente.CpfCnpj</td>
+                                    <td>@cliente.Email</td>
+                                    <td>@cliente.Telefone</td>
+                                    <td>@cliente.Endereco</td>
+                                    <td>@cliente.Cidade</td>
+                                    <td>@cliente.Estado</td>
+                                    <td>@cliente.Cep</td>
+                                    <td>@cliente.DataCadastro.ToString("dd/MM/yyyy")</td>
+                                    <td>
+                                        @if (cliente.Ativo)
+                                        {
+                                            <span class="badge bg-success">Ativo</span>
+                                        }
+                                        else
+                                        {
+                                            <span class="badge bg-danger">Inativo</span>
+                                        }
+                                    </td>
+                                </tr>
+                            }
+                        }
+                    </tbody>
+                </table>
+            </div>
+        </div>
+    </div>
+
+    <!-- Seção de Fornecedores -->
+    <div class="row">
+        <div class="col-12">
+            <h2 class="text-success mb-4">
+                <i class="fas fa-truck"></i> Fornecedores Cadastrados
+            </h2>
+            <div class="table-responsive">
+                <table class="table table-striped table-hover">
+                    <thead class="table-dark">
+                        <tr>
+                            <th>ID</th>
+                            <th>Razão Social</th>
+                            <th>Nome Fantasia</th>
+                            <th>CNPJ</th>
+                            <th>Email</th>
+                            <th>Telefone</th>
+                            <th>Endereço</th>
+                            <th>Cidade</th>
+                            <th>Estado</th>
+                            <th>CEP</th>
+                            <th>Tipo Serviço</th>
+                            <th>Data Cadastro</th>
+                            <th>Status</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                        @if (Model?.Fornecedores != null)
+                        {
+                            @foreach (var fornecedor in Model.Fornecedores)
+                            {
+                                <tr>
+                                    <td>@fornecedor.Id</td>
+                                    <td>@fornecedor.RazaoSocial</td>
+                                    <td>@fornecedor.NomeFantasia</td>
+                                    <td>@fornecedor.Cnpj</td>
+                                    <td>@fornecedor.Email</td>
+                                    <td>@fornecedor.Telefone</td>
+                                    <td>@fornecedor.Endereco</td>
+                                    <td>@fornecedor.Cidade</td>
+                                    <td>@fornecedor.Estado</td>
+                                    <td>@fornecedor.Cep</td>
+                                    <td>@fornecedor.TipoServico</td>
+                                    <td>@fornecedor.DataCadastro.ToString("dd/MM/yyyy")</td>
+                                    <td>
+                                        @if (fornecedor.Ativo)
+                                        {
+                                            <span class="badge bg-success">Ativo</span>
+                                        }
+                                        else
+                                        {
+                                            <span class="badge bg-danger">Inativo</span>
+                                        }
+                                    </td>
+                                </tr>
+                            }
+                        }
+                    </tbody>
+                </table>
+            </div>
+        </div>
+    </div>
+</div>
+
+<style>
+    .table th {
+        background-color: #343a40;
+        color: white;
+        font-weight: bold;
+    }
+    
+    .table-striped tbody tr:nth-of-type(odd) {
+        background-color: rgba(0,0,0,.05);
+    }
+    
+    .table-hover tbody tr:hover {
+        background-color: rgba(0,0,0,.075);
+    }
+    
+    .badge {
+        font-size: 0.8em;
+    }
+    
+    .text-primary {
+        color: #007bff !important;
+    }
+    
+    .text-success {
+        color: #28a745 !important;
+    }
+</style>
+
