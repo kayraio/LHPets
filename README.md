@@ -1,10 +1,10 @@
 # LH-Pets - Sistema de Gestão Veterinária
 
-## 📋 Sobre o Projeto
+## Sobre o Projeto
 
 O **LH-Pets** é um sistema de gestão para clínicas veterinárias desenvolvido pela **Celsius Consultoria** para a empresa **Balti**. O sistema permite o cadastro e gerenciamento de clientes (pessoa física e jurídica) e fornecedores, com foco em segurança de dados e conformidade com a LGPD.
 
-## 🏗️ Arquitetura
+## Arquitetura
 
 O projeto utiliza o padrão **MVC (Model-View-Controller)**:
 
@@ -12,7 +12,7 @@ O projeto utiliza o padrão **MVC (Model-View-Controller)**:
 - **View**: Interfaces de usuário (.cshtml)
 - **Controller**: Lógica de negócio e orquestração
 
-## 🚀 Tecnologias Utilizadas
+## Tecnologias Utilizadas
 
 - **.NET 8.0**
 - **ASP.NET Core MVC**
@@ -21,7 +21,7 @@ O projeto utiliza o padrão **MVC (Model-View-Controller)**:
 - **Bootstrap 5**
 - **Font Awesome**
 
-## 📁 Estrutura do Projeto
+## Estrutura do Projeto
 
 ```
 LHPets/
@@ -50,7 +50,7 @@ LHPets/
 └── appsettings.json              # Configurações da aplicação
 ```
 
-## 📦 Modelos de Dados
+## Modelos de Dados
 
 ### Cliente
 - **Id**: Identificador único
@@ -80,7 +80,7 @@ LHPets/
 - **DataCadastro**: Data de cadastro
 - **Ativo**: Status do fornecedor
 
-## 🔧 Como Executar
+## Como Executar
 
 ### Pré-requisitos
 - .NET SDK 8.0 ou superior instalado
@@ -113,7 +113,7 @@ ou
 http://localhost:5000
 ```
 
-## 🎯 Funcionalidades Implementadas
+## Funcionalidades Implementadas
 
 ✅ Modelo Cliente com validações
 ✅ Modelo Fornecedor com validações
@@ -124,7 +124,7 @@ http://localhost:5000
 ✅ Página de política de privacidade (LGPD)
 ✅ Layout profissional e moderno
 
-## 🔐 Segurança e LGPD
+## Segurança e LGPD
 
 O sistema foi desenvolvido com foco em:
 - **Validação de dados** com Data Annotations
@@ -132,7 +132,7 @@ O sistema foi desenvolvido com foco em:
 - **Política de privacidade clara**
 - **Proteção de dados sensíveis**
 
-## 📝 Próximos Passos
+## Próximos Passos
 
 - [ ] Integração com banco de dados (Entity Framework Core)
 - [ ] Sistema de autenticação e autorização
@@ -142,14 +142,14 @@ O sistema foi desenvolvido com foco em:
 - [ ] API REST
 - [ ] Testes unitários e de integração
 
-## 👥 Desenvolvedores
+## Desenvolvedores
 
 **Celsius Consultoria**
 - Serviços de desenvolvimento de sistemas web
 - Segurança de tecnologia da informação
 - Aplicação de boas práticas e metodologias modernas
 
-## 📄 Licença
+## Licença
 
 Este projeto foi desenvolvido para fins educacionais e comerciais pela Celsius Consultoria para a empresa Balti.
 
